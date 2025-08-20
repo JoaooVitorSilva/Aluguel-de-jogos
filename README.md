@@ -23,5 +23,17 @@ A ideia é simular o processo de **alugar e devolver boardgames** com uma interf
 
 ---
 
+## 🚀 Possíveis Melhorias
+- Integração com os jogos de tabuleiro  
+- Opção de alugar somente 1  
+- Interface de usuário
+- Adicionar valor ao aluguel
 
+---
+
+## 📥 Link do Projeto
+
+https://aluguel-de-jogos-psi-fawn.vercel.app/#
+
+💡 *Se você gostou deste projeto, deixe uma ⭐ no repositório!*
 
